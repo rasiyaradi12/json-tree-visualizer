@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/json-tree-visualizer/static/css/main.616ba065.css",
+    "main.js": "/json-tree-visualizer/static/js/main.94494a93.js",
+    "static/js/453.db02d858.chunk.js": "/json-tree-visualizer/static/js/453.db02d858.chunk.js",
+    "index.html": "/json-tree-visualizer/index.html",
+    "main.616ba065.css.map": "/json-tree-visualizer/static/css/main.616ba065.css.map",
+    "main.94494a93.js.map": "/json-tree-visualizer/static/js/main.94494a93.js.map",
+    "453.db02d858.chunk.js.map": "/json-tree-visualizer/static/js/453.db02d858.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.616ba065.css",
+    "static/js/main.94494a93.js"
+  ]
+}
